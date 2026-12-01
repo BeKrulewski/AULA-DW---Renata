@@ -15,7 +15,7 @@
   function aplicar() {
     document.body.classList.toggle('escuro', escuro);
     botao.textContent = escuro ? '\u2600\uFE0F' : '\uD83C\uDF19';
-    botao.setAttribute('aria-label', escuro ? 'Ativar modo claro' : 'Ativar modo escuro');
+    botao.setAttribute('aria-label', escuro ? 'modo claro' : 'modo escuro');
     botao.title = botao.getAttribute('aria-label');
   }
 
